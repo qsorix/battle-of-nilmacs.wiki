@@ -6,8 +6,11 @@ No. The game should be fun, not fair. There are many ways to win. You may write 
 
 That said, there are some features in place that aim to make the game fair when the code otherwise could result in some bias. One example is the ability to set random generator's seed via command line, which allows repeating a tournament in case there are some objections to its result. Another thing is randomized activation of creatures during a turn, so no species is favoured over another.
 
+### Q: How (sth) works? Why can't I (sth else)?
+Read the code of the engine. Understanding it is part of the challenge and a good way to increase your chances of winning! This is a tournament for programmers. You are a programmer, aren't you?
+
 ### Q: I have this idea...
-Great! Contributions are welcome. Clone the repository, implement it, send me a pull request. If you're lazy, you may create an issue and describe your idea, but keep in mind I'm a lazy guy too.
+Great! Contributions are welcome. Clone the repository, implement it, send me a pull request. Unit tests are mandatory. If you're lazy, you may create an issue and describe your idea, but keep in mind I'm a lazy guy too.
 
 ### Q: I've found a bug!
-Cool. I've left it especially for you ;-). Please create an issue, even better a pull request with the fix.
+Duh, I've left it especially for you ;-). Please create an issue, even better a pull request with a fix.
