@@ -11,7 +11,7 @@ Yes... Kind of. Depends who runs the tournament. So assuming it is me. If your e
 
 If in doubt, ask the guy who runs the tournament for you.
 
-### Q: There's only one run, what if I would won on a rerun?
+### Q: There's only one run, what if I won on a rerun?
 There's just one run. I'm not aware of any type of a competition on this planet that is ultimately fair and always the best one wins. It's a game, enjoy the play, don't think about winning.
 
 Note that the seed is hardcoded in the tournament.sh script. If you're unlucky, blame the random number generator.
