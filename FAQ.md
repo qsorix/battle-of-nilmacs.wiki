@@ -19,9 +19,6 @@ Note that the seed is hardcoded in the tournament.sh script. If you're unlucky, 
 ### Q: How to print debug messages in my AI?
 You need to disable the sandbox. By default AI is executed in a limited environment. See Game:create_sandbox and follow the code.
 
-### Q: Are you going to change (sth) before the tournament?
-I want you to be able to test your strategy on the same code that will be used to run it. I will not change any game-balance related parameters, like energy costs, turn costs, initial energy pool etc. I may do some fixes to address performance issues, but only such that will not impact game's behaviour as seen by the Nilmacs, so it should not impact your strategy... unless you're exploiting some bug I have not noticed yet. :)
-
 ### Q: How (sth) works? Why can't I (sth else)?
 Read the code of the engine. Understanding it is part of the challenge and a good way to increase your chances of winning! This is a tournament for programmers. You are a programmer, aren't you?
 
